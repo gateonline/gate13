@@ -1,4 +1,3 @@
-
 const questions = [
 
   // Q1 — MCQ — 1 MARK
@@ -166,7 +165,7 @@ const questions = [
     explanation: "Creep compliance J(t) = ε(t)/σ0 = 0.08/5 = 0.016 MPa⁻¹. Therefore, the correct answer is option B."
   },
 
-  // Q12 — MCQ — 2 MARKS
+  // Q12 — MCQ — 1 MARK
   {
     question: "Which of the following statements about Izod and Charpy impact tests is correct?",
     options: [
@@ -177,11 +176,11 @@ const questions = [
     ],
     answer: 1,
     type: "MCQ",
-    marks: 2,
+    marks: 1,
     explanation: "Both tests evaluate impact resistance by measuring the energy absorbed during fracture. Their specimen support and notch configurations differ."
   },
 
-  // Q13 — MCQ — 2 MARKS
+  // Q13 — MCQ — 1 MARK
   {
     question: "Which statement correctly describes Shore A and Shore D hardness testing?",
     options: [
@@ -192,11 +191,11 @@ const questions = [
     ],
     answer: 0,
     type: "MCQ",
-    marks: 2,
+    marks: 1,
     explanation: "Shore A is commonly used for softer rubber-like materials. Shore D is used for harder elastomers and rigid plastics."
   },
 
-  // Q14 — MCQ — 2 MARKS
+  // Q14 — MCQ — 1 MARK
   {
     question: "A polymer specimen absorbs 100 J of energy during deformation and returns 70 J during unloading. Calculate the resilience percentage, assuming resilience is defined as the ratio of recovered energy to absorbed energy.",
     options: [
@@ -207,11 +206,11 @@ const questions = [
     ],
     answer: 2,
     type: "MCQ",
-    marks: 2,
+    marks: 1,
     explanation: "Resilience = (Recovered energy/Absorbed energy) × 100 = (70/100) × 100 = 70%."
   },
 
-  // Q15 — MCQ — 2 MARKS
+  // Q15 — MCQ — 1 MARK
   {
     question: "Which of the following statements about Tg is correct?",
     options: [
@@ -222,11 +221,11 @@ const questions = [
     ],
     answer: 1,
     type: "MCQ",
-    marks: 2,
+    marks: 1,
     explanation: "Glass transition is associated with the mobility of polymer chain segments in amorphous regions. Both amorphous and semicrystalline polymers can exhibit Tg."
   },
 
-  // Q16 — MCQ — 2 MARKS
+  // Q16 — MCQ — 1 MARK
   {
     question: "A polymer sample of mass 10 mg absorbs 20 J of heat during melting. Calculate its enthalpy of fusion.",
     options: [
@@ -237,11 +236,11 @@ const questions = [
     ],
     answer: 3,
     type: "MCQ",
-    marks: 2,
+    marks: 1,
     explanation: "Mass = 10 mg = 0.01 g. Enthalpy of fusion = Heat absorbed/Mass = 20/0.01 = 2000 J/g. Therefore, the correct answer is option D."
   },
 
-  // Q17 — MCQ — 2 MARKS
+  // Q17 — MCQ — 1 MARK
   {
     question: "A semicrystalline polymer has an experimentally measured heat of fusion of 60 J/g. The heat of fusion of its 100% crystalline form is 150 J/g. Calculate the percentage crystallinity, assuming no cold-crystallisation correction and no filler.",
     options: [
@@ -252,11 +251,11 @@ const questions = [
     ],
     answer: 2,
     type: "MCQ",
-    marks: 2,
+    marks: 1,
     explanation: "Percentage crystallinity Xc = (ΔHm/ΔHm°) × 100 = (60/150) × 100 = 40%."
   },
 
-  // Q18 — MCQ — 2 MARKS
+  // Q18 — MCQ — 1 MARK
   {
     question: "Which factor generally increases the measured HDT of a polymer?",
     options: [
@@ -267,11 +266,11 @@ const questions = [
     ],
     answer: 2,
     type: "MCQ",
-    marks: 2,
+    marks: 1,
     explanation: "A stiffer polymer generally undergoes less deformation under a given load and therefore tends to have a higher HDT. The measured HDT also depends on specimen geometry, applied stress and test method."
   },
 
-  // Q19 — MCQ — 2 MARKS
+  // Q19 — MCQ — 1 MARK
   {
     question: "In a Vicat softening temperature test, the temperature is recorded when a specified flat-ended needle penetrates the specimen to a depth of:",
     options: [
@@ -282,11 +281,11 @@ const questions = [
     ],
     answer: 1,
     type: "MCQ",
-    marks: 2,
+    marks: 1,
     explanation: "The standard Vicat endpoint is 1 mm penetration under specified test conditions."
   },
 
-  // Q20 — MCQ — 2 MARKS
+  // Q20 — MCQ — 1 MARK
   {
     question: "A polymer rod of initial length 200 mm expands by 0.8 mm when its temperature increases by 40°C. Calculate its average linear coefficient of thermal expansion.",
     options: [
@@ -297,7 +296,7 @@ const questions = [
     ],
     answer: 1,
     type: "MCQ",
-    marks: 2,
+    marks: 1,
     explanation: "α = ΔL/(L0ΔT) = 0.8/(200 × 40) = 0.0001 K⁻¹ = 100 × 10⁻⁶ K⁻¹."
   },
 
